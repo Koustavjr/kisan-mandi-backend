@@ -3,10 +3,10 @@
 This repo contains the backend of Kisan Backend website where buyers and farmers are brought together by eliminating the middle man.
 
 # ER-Diagram
-![public\Untitled.png](public\Untitled.png)
+![public\Untitled.png](public/Untitled.png)
 
 # Real time mail update method using node mailer
-![](public\mail.png)
+![](public/mail.png)
 
 # Payment Gateway Integration
 
